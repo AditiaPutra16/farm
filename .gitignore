@@ -1,0 +1,8 @@
+backend-farm/node_modules/
+frontend-farm/node_modules/
+
+backend-farm/.env
+frontend-farm/.env
+
+*.log
+.DS_Store
